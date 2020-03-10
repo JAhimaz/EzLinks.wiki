@@ -4,7 +4,7 @@ Welcome to the **EzLinks** wiki! - Here you can find most (If not all) of the **
 
 
 ## Quick Navigation
-| Setup & Configuration  | Commands & Permissions | Support |
+| Setup & Configuration  | Commands & Permissions | Plugin Support |
 | ------------- | ------------- | ------------- |
 | ![Setup&Configuration](https://raw.githubusercontent.com/wiki/snowplow/snowplow/images/tools.png)  | ![Commands&Permissions](https://raw.githubusercontent.com/wiki/snowplow/snowplow/images/database.png)  | ![Support](https://raw.githubusercontent.com/wiki/snowplow/snowplow/images/help.png)  | 
 | Setup & Configuration  | Commands & Permissions | Support |
