@@ -1,5 +1,7 @@
 Welcome to the **EzLinks** wiki! - Here you can find most (If not all) of the **FAQ/Setup/Permissions** for this plugin. This plugin was created by Joshua Ahimaz [(Github)](https://github.com/JAhimaz) [(SpigotMc)](https://www.spigotmc.org/members/itsjustdsaw.669026/).
 
+What is EzLinks? EzLinks is a Spigot plugin built to make attaching websites/links/invites to your server much easier with a simple command, get access to a GUI filled with the different possible links.
+
 **EzLinks** Current Version is **1.0.0**
 
 
