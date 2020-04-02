@@ -2,7 +2,7 @@ Welcome to the **EzLinks** wiki! - Here you can find most (If not all) of the **
 
 What is EzLinks? EzLinks is a Spigot plugin built to make attaching websites/links/invites to your server much easier with a simple command, get access to a GUI filled with the different possible links.
 
-**EzLinks** Current Version is **1.0.0**
+**EzLinks** Current Version is **1.1.0**
 
 
 ## Quick Navigation
